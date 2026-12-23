@@ -1,4 +1,3 @@
-```markdown
 # Intelligent Employee Onboarding Assistant
 
 ## Problem
@@ -64,4 +63,3 @@ Help new employees find reliable information from company onboarding and policy 
 ## Demo data
 
 Use a fictional company, fictional policies, and fictional employee contacts. Label all sample data as fictional. Do not use real employee information or present invented policy values as real company rules.
-```
