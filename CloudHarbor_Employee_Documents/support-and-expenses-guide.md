@@ -2,15 +2,17 @@
 
 **CloudHarbor Software & Cloud Solutions**
 
-| Document control | Details |
-| --- | --- |
-| Document ID | CH-OPS-001 |
-| Owners | IT Operations and Finance |
-| Administrative contact | Workplace Administration |
-| Version | 2.1 |
-| Effective date | 23 December 2026 |
-| Review date | 23 December 2027 |
-| Status | Current |
+| Document control       | Details                   |
+| ---------------------- | ------------------------- |
+| Document ID            | CH-OPS-001                |
+| Owners                 | IT Operations and Finance |
+| Administrative contact | Workplace Administration  |
+| Version                | 2.2                       |
+| Effective date         | 23 December 2026          |
+| Review date            | 23 December 2027          |
+| Status                 | Current                   |
+
+> **Demo data notice:** Company names, policies, people, and contact details in this document are fictional and are provided for demonstration only.
 
 This guide explains where to take IT, administrative, and expense questions and what information to provide. Addresses ending in .example are non-routable placeholders; replace them with approved company channels before operational use.
 
@@ -84,12 +86,12 @@ For an expense-system issue, missing documentation, a receipt exception, or clai
 
 ## 5. Service contacts
 
-| Request | Contact |
-| --- | --- |
-| IT access, devices, tools, or security incident | IT Operations · [it@cloudharbor.example](mailto:it@cloudharbor.example) |
-| Office, building, workspace, or equipment logistics | Workplace Administration · [admin@cloudharbor.example](mailto:admin@cloudharbor.example) |
-| Expense system, approvals, receipts, or claim status | Finance / Expenses · [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example) |
-| Onboarding and People Operations routing | Jordan Patel · [onboarding@cloudharbor.example](mailto:onboarding@cloudharbor.example) · ext. 2402 |
-| Team priority, business need, or customer coverage | Maya Chen · [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401 |
+| Request                                              | Contact                                                                                            |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| IT access, devices, tools, or security incident      | IT Operations · [it@cloudharbor.example](mailto:it@cloudharbor.example)                            |
+| Office, building, workspace, or equipment logistics  | Workplace Administration · [admin@cloudharbor.example](mailto:admin@cloudharbor.example)           |
+| Expense system, approvals, receipts, or claim status | Finance / Expenses · [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example)           |
+| Onboarding and People Operations routing             | Jordan Patel · [onboarding@cloudharbor.example](mailto:onboarding@cloudharbor.example) · ext. 2402 |
+| Team priority, business need, or customer coverage   | Maya Chen · [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401      |
 
 See the [team directory](team-directory.md) for contact responsibilities and the [employee handbook](employee-handbook.md) for information-security and workplace expectations.

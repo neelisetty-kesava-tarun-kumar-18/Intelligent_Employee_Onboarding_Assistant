@@ -2,15 +2,17 @@
 
 **CloudHarbor Software & Cloud Solutions**
 
-| Document control | Details |
-| --- | --- |
-| Document ID | CH-PEO-001 |
-| Owner | People Operations |
+| Document control    | Details                              |
+| ------------------- | ------------------------------------ |
+| Document ID         | CH-PEO-001                           |
+| Owner               | People Operations                    |
 | Day-one coordinator | Jordan Patel, Onboarding Coordinator |
-| Version | 2.1 |
-| Effective date | 23 December 2026 |
-| Review date | 23 December 2027 |
-| Status | Current |
+| Version             | 2.2                                  |
+| Effective date      | 23 December 2026                     |
+| Review date         | 23 December 2027                     |
+| Status              | Current                              |
+
+> **Demo data notice:** Company names, policies, people, and contact details in this document are fictional and are provided for demonstration only.
 
 This checklist coordinates a new employee’s first day and initial setup. Use it with the employee’s agreed schedule, work location, time zone, accessibility arrangements, and location-specific requirements.
 
@@ -50,19 +52,19 @@ This checklist coordinates a new employee’s first day and initial setup. Use i
 
 Times are local to the employee. Meeting hosts should leave room for access issues and adjust breaks to the employee’s agreed schedule and local requirements.
 
-| Local time | Session | Lead | Intended outcome |
-| --- | --- | --- | --- |
-| 9:00–9:30 | Welcome and day plan | Jordan Patel | Employee knows the schedule, contacts, and where to raise questions |
-| 9:30–10:15 | Device and account setup | IT Operations | Employee signs in, enrolls MFA, and reaches core tools |
-| 10:15–11:00 | Company, people, and policies | Jordan Patel | Employee understands the company’s work, contacts, and policy set |
-| 11:00–12:00 | Team introduction and role context | Maya Chen | Employee understands team responsibilities and work coordination |
-| 12:00–1:00 | Meal break | Employee | Scheduled meal break, subject to the agreed schedule and local requirements |
-| 1:00–2:00 | Product and cloud services overview | Maya Chen or delegate | Employee understands the products, service model, and customer context |
-| 2:00–2:30 | Security and safe-work orientation | IT Operations / Manager | Employee knows baseline controls and incident reporting route |
-| 2:30–3:30 | Role kickoff and first assignment | Maya Chen | Employee agrees on priorities, expected outcome, and support contact |
-| 3:30–4:30 | Complete setup and review team materials | Employee with teammate | Remaining access gaps are recorded; employee finds core documentation |
-| 4:30–5:00 | Manager check-in | Maya Chen | Questions are answered and the next check-in is scheduled |
-| 5:00–5:30 | Wrap-up and next-day plan | Jordan Patel / employee | Open actions have an owner and next workday plan is clear |
+| Local time  | Session                                  | Lead                    | Intended outcome                                                            |
+| ----------- | ---------------------------------------- | ----------------------- | --------------------------------------------------------------------------- |
+| 9:00–9:30   | Welcome and day plan                     | Jordan Patel            | Employee knows the schedule, contacts, and where to raise questions         |
+| 9:30–10:15  | Device and account setup                 | IT Operations           | Employee signs in, enrolls MFA, and reaches core tools                      |
+| 10:15–11:00 | Company, people, and policies            | Jordan Patel            | Employee understands the company’s work, contacts, and policy set           |
+| 11:00–12:00 | Team introduction and role context       | Maya Chen               | Employee understands team responsibilities and work coordination            |
+| 12:00–1:00  | Meal break                               | Employee                | Scheduled meal break, subject to the agreed schedule and local requirements |
+| 1:00–2:00   | Product and cloud services overview      | Maya Chen or delegate   | Employee understands the products, service model, and customer context      |
+| 2:00–2:30   | Security and safe-work orientation       | IT Operations / Manager | Employee knows baseline controls and incident reporting route               |
+| 2:30–3:30   | Role kickoff and first assignment        | Maya Chen               | Employee agrees on priorities, expected outcome, and support contact        |
+| 3:30–4:30   | Complete setup and review team materials | Employee with teammate  | Remaining access gaps are recorded; employee finds core documentation       |
+| 4:30–5:00   | Manager check-in                         | Maya Chen               | Questions are answered and the next check-in is scheduled                   |
+| 5:00–5:30   | Wrap-up and next-day plan                | Jordan Patel / employee | Open actions have an owner and next workday plan is clear                   |
 
 ## 3. First-day completion checklist
 
@@ -99,7 +101,23 @@ Never share a password, recovery code, or one-time authentication code. Do not p
 - [ ] Manager confirms the next workday’s first priority and the next check-in.
 - [ ] Coordinator confirms outstanding onboarding actions and follow-up appointments.
 
-## 5. First-week follow-up
+## 5. Days 2–3
+
+The activities below are fictional demonstration content. Adapt them to the employee’s role, approved tools, and local arrangements.
+
+### Day 2
+
+- [ ] Complete the assigned security and product orientation.
+- [ ] Finish setup of the approved development workspace or role-specific tools; ask IT Operations about access gaps.
+- [ ] Pair with the assigned teammate to review the team’s service overview and where current documentation is kept.
+
+### Day 3
+
+- [ ] Review the first assignment with the manager and confirm its expected outcome.
+- [ ] Complete a small guided task using an approved development or training environment.
+- [ ] Review remaining setup questions and agree on priorities for the rest of the first week.
+
+## 6. First-week follow-up
 
 During the first week, the manager checks that the employee can access the tools required for the role, understands initial priorities, and knows where to get help. The coordinator closes onboarding actions or assigns each remaining item an owner and due date.
 

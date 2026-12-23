@@ -2,15 +2,17 @@
 
 **CloudHarbor Software & Cloud Solutions**
 
-| Document control | Details |
-| --- | --- |
-| Document ID | CH-PEO-004 |
-| Owner | People Operations |
+| Document control    | Details                                              |
+| ------------------- | ---------------------------------------------------- |
+| Document ID         | CH-PEO-004                                           |
+| Owner               | People Operations                                    |
 | Contributing owners | IT Operations, Workplace Administration, Engineering |
-| Version | 2.1 |
-| Effective date | 23 December 2026 |
-| Review date | 23 December 2027 |
-| Status | Current |
+| Version             | 2.2                                                  |
+| Effective date      | 23 December 2026                                     |
+| Review date         | 23 December 2027                                     |
+| Status              | Current                                              |
+
+> **Demo data notice:** Company names, policies, people, and contact details in this document are fictional and are provided for demonstration only.
 
 ## Welcome
 
@@ -46,12 +48,12 @@ Use company information only for authorized work. Protect it according to its se
 
 Use the label applied by the company system, customer agreement, or project owner. If no label is present, treat non-public business information as Internal and ask the owner before external sharing.
 
-| Label | Examples | Handling expectation |
-| --- | --- | --- |
-| Public | Approved marketing material and published product documentation | Share externally only in the approved published form |
-| Internal | Routine work instructions, internal plans, and non-public engineering notes | Share with authorized coworkers through company-approved systems |
-| Confidential | Customer information, employee records, source code, contracts, business plans, and non-public security details | Restrict access to people with a work need; use approved storage and transfer methods |
-| Restricted | Passwords, private keys, authentication recovery data, payment credentials, and highly sensitive customer or regulated data | Use only specifically approved systems; never put in email, chat, source code, or general-purpose documents |
+| Label        | Examples                                                                                                                    | Handling expectation                                                                                        |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Public       | Approved marketing material and published product documentation                                                             | Share externally only in the approved published form                                                        |
+| Internal     | Routine work instructions, internal plans, and non-public engineering notes                                                 | Share with authorized coworkers through company-approved systems                                            |
+| Confidential | Customer information, employee records, source code, contracts, business plans, and non-public security details             | Restrict access to people with a work need; use approved storage and transfer methods                       |
+| Restricted   | Passwords, private keys, authentication recovery data, payment credentials, and highly sensitive customer or regulated data | Use only specifically approved systems; never put in email, chat, source code, or general-purpose documents |
 
 ### Required practices
 
@@ -94,13 +96,13 @@ Use company systems for authorized business. Keep project decisions, customer co
 
 ## 7. Questions and related documents
 
-| Topic | First contact |
-| --- | --- |
-| Team priorities, workload, or work concern | Maya Chen, Engineering Manager · [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401 |
-| Onboarding or People Operations process | Jordan Patel, Onboarding Coordinator · [onboarding@cloudharbor.example](mailto:onboarding@cloudharbor.example) · ext. 2402 |
-| Device, access, security, or approved tools | IT Operations · [it@cloudharbor.example](mailto:it@cloudharbor.example) |
-| Office and equipment administration | Workplace Administration · [admin@cloudharbor.example](mailto:admin@cloudharbor.example) |
-| Expense process | Finance / Expenses · [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example) |
+| Topic                                       | First contact                                                                                                              |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Team priorities, workload, or work concern  | Maya Chen, Engineering Manager · [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401         |
+| Onboarding or People Operations process     | Jordan Patel, Onboarding Coordinator · [onboarding@cloudharbor.example](mailto:onboarding@cloudharbor.example) · ext. 2402 |
+| Device, access, security, or approved tools | IT Operations · [it@cloudharbor.example](mailto:it@cloudharbor.example)                                                    |
+| Office and equipment administration         | Workplace Administration · [admin@cloudharbor.example](mailto:admin@cloudharbor.example)                                   |
+| Expense process                             | Finance / Expenses · [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example)                                   |
 
 Related documents: [onboarding checklist](onboarding-checklist.md), [team directory](team-directory.md), [leave and attendance policy](leave-attendance-policy.md), and [support and expenses guide](support-and-expenses-guide.md).
 

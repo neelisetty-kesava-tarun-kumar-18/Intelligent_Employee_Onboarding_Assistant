@@ -2,15 +2,17 @@
 
 **CloudHarbor Software & Cloud Solutions**
 
-| Document control | Details |
-| --- | --- |
-| Document ID | CH-PEO-003 |
-| Policy owner | People Operations |
-| Approver | Head of People Operations |
-| Version | 2.1 |
-| Effective date | 23 December 2026 |
-| Review date | 23 December 2027 |
-| Status | Current |
+| Document control | Details                   |
+| ---------------- | ------------------------- |
+| Document ID      | CH-PEO-003                |
+| Policy owner     | People Operations         |
+| Approver         | Head of People Operations |
+| Version          | 2.2                       |
+| Effective date   | 23 December 2026          |
+| Review date      | 23 December 2027          |
+| Status           | Current                   |
+
+> **Demo data notice:** Company names, policies, people, and contact details in this document are fictional and are provided for demonstration only.
 
 ## 1. Purpose and scope
 

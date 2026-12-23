@@ -2,31 +2,33 @@
 
 **CloudHarbor Software & Cloud Solutions**
 
-| Document control | Details |
-| --- | --- |
-| Document ID | CH-PEO-002 |
-| Owner | People Operations |
-| Version | 2.1 |
-| Effective date | 23 December 2026 |
-| Review date | 23 December 2027 |
-| Status | Current |
+| Document control | Details           |
+| ---------------- | ----------------- |
+| Document ID      | CH-PEO-002        |
+| Owner            | People Operations |
+| Version          | 2.2               |
+| Effective date   | 23 December 2026  |
+| Review date      | 23 December 2027  |
+| Status           | Current           |
+
+> **Demo data notice:** Company names, policies, people, and contact details in this document are fictional and are provided for demonstration only.
 
 Use this directory to route common employee questions. People Operations reviews the directory when a role or support route changes.
 
 ## Leadership and onboarding
 
-| Contact | Role | Work contact | Contact for |
-| --- | --- | --- | --- |
-| **Maya Chen** | Engineering Manager | [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401 | Role expectations, engineering priorities, workload, team coordination, feedback, and project escalation |
+| Contact          | Role                                      | Work contact                                                                        | Contact for                                                                                                                |
+| ---------------- | ----------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Maya Chen**    | Engineering Manager                       | [maya.chen@cloudharbor.example](mailto:maya.chen@cloudharbor.example) · ext. 2401   | Role expectations, engineering priorities, workload, team coordination, feedback, and project escalation                   |
 | **Jordan Patel** | Onboarding Coordinator, People Operations | [onboarding@cloudharbor.example](mailto:onboarding@cloudharbor.example) · ext. 2402 | Start-day logistics, onboarding follow-up, People Operations process questions, and routing a confidential people question |
 
 ## Shared service contacts
 
-| Team | Work contact | Contact for |
-| --- | --- | --- |
-| IT Operations / Service Desk | [it@cloudharbor.example](mailto:it@cloudharbor.example) | Accounts, permissions, devices, approved software, connectivity, phishing reports, and suspected security incidents |
-| Workplace Administration | [admin@cloudharbor.example](mailto:admin@cloudharbor.example) | Building access, workspace and equipment logistics, mail, meeting rooms, and general administrative routing |
-| Finance / Expenses | [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example) | Expense process, submission-system access, receipt exceptions, and payment-status questions |
+| Team                         | Work contact                                                        | Contact for                                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| IT Operations / Service Desk | [it@cloudharbor.example](mailto:it@cloudharbor.example)             | Accounts, permissions, devices, approved software, connectivity, phishing reports, and suspected security incidents |
+| Workplace Administration     | [admin@cloudharbor.example](mailto:admin@cloudharbor.example)       | Building access, workspace and equipment logistics, mail, meeting rooms, and general administrative routing         |
+| Finance / Expenses           | [expenses@cloudharbor.example](mailto:expenses@cloudharbor.example) | Expense process, submission-system access, receipt exceptions, and payment-status questions                         |
 
 ## Routing guidance
 
