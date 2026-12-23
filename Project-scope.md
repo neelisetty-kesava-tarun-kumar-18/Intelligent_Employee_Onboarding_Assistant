@@ -10,6 +10,10 @@ This application lets employees ask questions in plain language. It searches app
 
 Help new employees find reliable information from company onboarding and policy documents. The assistant should save time while making it clear where each answer came from.
 
+## Rasa NLU Service
+
+Rasa runs locally as a separate Python service. It identifies the type of employee question, such as leave, onboarding, IT support, or expenses, and extracts useful details such as dates or work location. The Java backend calls Rasa over a local REST endpoint. Document retrieval and source-backed answer generation are handled by the Java application.
+
 ## Basic user flow
 
 1. An employee signs in to the application.
