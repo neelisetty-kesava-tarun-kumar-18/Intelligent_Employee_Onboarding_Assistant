@@ -1,6 +1,6 @@
 # Intelligent Employee Onboarding Assistant
 
-A student project to help new employees find answers to onboarding questions using company-provided documents and showing the sources used.
+A project to help new employees find answers to onboarding questions using company-provided documents and showing the sources used.
 
 ## Project status
 
