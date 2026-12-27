@@ -11,8 +11,8 @@
 	<groupId>com.cloudharbor</groupId>
 	<artifactId>onboarding-assistant</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>Onboarding Assistant</name>
+	<description>Employee onboarding assistant backend</description>
 	<url/>
 	<licenses>
 		<license/>
