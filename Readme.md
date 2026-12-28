@@ -1,22 +1,25 @@
 # Intelligent Employee Onboarding Assistant
 
-A project to help new employees find answers to onboarding questions using company-provided documents and showing the sources used.
+A learning project to help new employees find answers to onboarding questions using company-provided documents and see which documents are available to the assistant.
 
 ## Project status
 
-This project is being built in small steps. The Spring Boot backend has been created, and its health endpoint is working.
+The Spring Boot backend is running and has two endpoints:
 
-The document search, source-based answers, Rasa integration, and employee contact suggestions are planned features. They are not implemented yet.
+- `/api/health` confirms that the backend is running.
+- `/api/documents` returns the names of the five approved sample documents.
 
-## Current feature
+The backend does not yet search document contents or answer employee questions. Source citations, unanswered-question handling, contact suggestions, Rasa integration, and the employee-facing interface are planned work.
 
-The backend provides a health endpoint:
+## Current features
+
+### Health endpoint
 
 ```text
 GET /api/health
 ```
 
-A successful response looks like:
+Example response:
 
 ```json
 {
@@ -24,6 +27,26 @@ A successful response looks like:
   "status": "ok"
 }
 ```
+
+### Document list endpoint
+
+```text
+GET /api/documents
+```
+
+Example response:
+
+```json
+[
+  "employee-handbook.md",
+  "leave-attendance-policy.md",
+  "onboarding-checklist.md",
+  "support-and-expenses-guide.md",
+  "team-directory.md"
+]
+```
+
+This endpoint lists document filenames. It does not read or search their contents yet.
 
 ## Technology
 
@@ -34,41 +57,62 @@ A successful response looks like:
 
 ## Run the backend
 
-You need a compatible JDK installed. Open a terminal in the `backend` folder and run:
+You need a compatible JDK installed. Open a terminal in the repository’s top-level folder and run:
 
 ```powershell
+cd onboarding-assistant
 .\mvnw.cmd spring-boot:run
 ```
 
-When the application starts, open this URL in your browser:
+After the application starts, open either endpoint in your browser:
 
 ```text
 http://localhost:8080/api/health
+http://localhost:8080/api/documents
 ```
-
-You should receive a JSON response with the service name and `"status": "ok"`.
 
 ## Project structure
 
 ```text
-onboarding-assistant/
-  pom.xml
-  src/
-    main/
-      java/
-        com/
-          cloudharbor/
-            onboarding_assistant/
-              OnboardingAssistantApplication.java
-              health/
-                HealthController.java
+Intelligent_Employee_Onboarding_Assistant/
+├── Project-scope.md
+├── Readme.md
+├── question-test-cases.md
+├── sample-data/
+│   └── test-fixtures/
+│       └── conflicts/
+│           ├── onboarding-checklist-v1.md
+│           └── onboarding-checklist-v2.md
+└── onboarding-assistant/
+    ├── pom.xml
+    ├── mvnw
+    ├── mvnw.cmd
+    └── src/
+        └── main/
+            ├── java/
+            │   └── com/cloudharbor/onboarding_assistant/
+            │       ├── OnboardingAssistantApplication.java
+            │       ├── health/
+            │       │   └── HealthController.java
+            │       └── documents/
+            │           └── DocumentController.java
+            └── resources/
+                ├── application.properties
+                └── company-documents/
+                    ├── employee-handbook.md
+                    ├── leave-attendance-policy.md
+                    ├── onboarding-checklist.md
+                    ├── support-and-expenses-guide.md
+                    └── team-directory.md
 ```
+
+The conflict fixture documents are test-only examples. They are not part of the active company document set.
 
 ## Planned work
 
-- Read approved onboarding documents
-- Find relevant information for an employee's question
-- Return an answer with its document source
+- Read and search the approved onboarding document contents
+- Answer employee questions using information found in those documents
+- Show the source document for each answer
 - Explain when the documents do not contain an answer
 - Suggest the appropriate company contact when needed
 - Add a local Rasa service to identify question intent
@@ -76,8 +120,10 @@ onboarding-assistant/
 
 ## Sample company documents
 
-The sample company documents are fictional and are for learning and demonstration. Replace them with approved documents before using this project in a real organization.
+The company, policies, names, and contact details in the sample documents are fictional and for learning and demonstration. Replace them with approved company information before any real use.
 
 ## Learning project
 
-This project is intended for learning Java, Spring Boot, Maven, and the design of a document-grounded onboarding assistant.
+This project is intended for learning Java, Spring Boot, Maven, and how to build an onboarding assistant that uses company documents.
+
+Backend folder: onboarding-assistant
