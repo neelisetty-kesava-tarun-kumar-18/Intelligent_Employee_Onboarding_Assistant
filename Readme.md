@@ -51,7 +51,7 @@ You should receive a JSON response with the service name and `"status": "ok"`.
 ## Project structure
 
 ```text
-backend/
+onboarding-assistant/
   pom.xml
   src/
     main/
