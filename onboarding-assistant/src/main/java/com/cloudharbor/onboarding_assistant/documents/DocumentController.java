@@ -1,7 +1,9 @@
 package com.cloudharbor.onboarding_assistant.documents;
 
+import java.io.IOException;
 import java.util.List;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -35,6 +37,12 @@ public class DocumentController {
 			String contents = documentService.getDocumentContents(filename);
 			return ResponseEntity.ok(contents);
 		}
-		catch(){}
+		catch(DocumentNotFoundException exception){
+			return ResponseEntity.notFound().build();
+		}
+		catch(IOException exception) {
+			return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).build();
+		}
+		
 	}
 }
