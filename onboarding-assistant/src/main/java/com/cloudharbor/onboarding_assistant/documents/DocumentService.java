@@ -6,7 +6,9 @@ import java.nio.charset.StandardCharsets;
 import java.util.Set;
 
 import org.springframework.core.io.ClassPathResource;
+import org.springframework.stereotype.Service;
 
+@Service
 public class DocumentService {
 	
 	private static final String DOCUMENTS_FOLDER = "company-documents/";
