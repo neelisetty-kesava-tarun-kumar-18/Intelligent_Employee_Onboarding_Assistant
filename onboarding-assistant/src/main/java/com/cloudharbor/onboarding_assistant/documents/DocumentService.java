@@ -18,6 +18,7 @@ public class DocumentService {
             "support-and-expenses-guide.md",
             "team-directory.md"
             );
+	
 	public String getDocumentContents(String filename) throws IOException{
 		if(!ALLOWED_FILENAMES.contains(filename)) {
 			throw new DocumentNotFoundException();
